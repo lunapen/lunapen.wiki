@@ -17,7 +17,7 @@ Welcome to the luna Wiki!!!
 - [ ] ipad间隔15分钟
 
 ## 资料链接
-     说明：鼠标移到下面链接上点击鼠标的右健，选择“新建标签页”
+      **说明：鼠标移到下面链接上点击鼠标的右健，选择“新建标签页打开链接”**
 * [春天来了](春天来了)
 * [西游记](https://www.ximalaya.com/xiangsheng/3196/)
 * [深圳图书馆](https://www.szlib.org.cn/)
