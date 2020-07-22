@@ -9,8 +9,6 @@ Welcome to the luna Wiki!!!
   - [ ] 读书
   - [ ] 趣配音
   - [ ] 小鱼数学视频
-  - [ ] 网课
-  - [ ] 网络教学视频
   - [ ] 妈妈的英语打卡
   - [ ] [五年级配套英语阅读资料](https://mp.weixin.qq.com/s?__biz=MzI2MTIxOTUxMg==&mid=2650392325&idx=3&sn=a13bfe7ab117786a62b61dd886a2432a&chksm=f250d2d2c5275bc47387bcf9c630d34ea13eb08e1d7247bec57eac28e0ff9bebe3323473af43&scene=21#wechat_redirect)
 - [ ] 5小时ipad
